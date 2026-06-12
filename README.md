@@ -1,5 +1,7 @@
 # MoDELib2 Developer README
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 MoDELib2 is a C++20 research codebase for defect-evolution simulation in crystalline materials.  This fork extends the MoDELib discrete-dislocation-dynamics stack with cluster-dynamics-assisted climb, bulk-diffusion climb, and pipe-diffusion climb logic.
 
 This document is written for developers who need to modify, debug, or extend the code.  It focuses on architecture, module contracts, build constraints, data flow, and active engineering risks.
